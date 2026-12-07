@@ -15,5 +15,6 @@ env/
 __pycache__/
 *.pyc
 
-# Archivos temporales de notebooks
+# Archivos temporales de notebooks y Tableau
 .ipynb_checkpoints/
+~*.twbr

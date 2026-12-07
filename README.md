@@ -1,3 +1,5 @@
 # Inundaciones Urbanas y Drenaje en Nueva York (2025)
 
-Proyecto final de Tópicos de Big Data. Análisis de inundaciones urbanas y drenaje en Nueva York durante 2025 usando Databricks, PySpark, SQL, Delta Lake y Tableau Public.
+Análisis en Databricks, PySpark, SQL y Delta Lake.
+
+Dashboard: https://public.tableau.com/shared/BRK2FGBF7?:display_count=n&:origin=viz_share_link
