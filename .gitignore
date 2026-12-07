@@ -1,0 +1,19 @@
+# Credenciales
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caches de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de notebooks
+.ipynb_checkpoints/
